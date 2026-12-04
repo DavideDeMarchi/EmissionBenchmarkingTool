@@ -10,6 +10,6 @@ See https://www.sphinx-doc.org/en/master/contents.html and https://docutils.sour
 
 Readthedocs is used to deploy the help.
 
-Output is available at: https://EmissionBenchmarkingTool.readthedocs.io
+Output is available at: https://emissionbenchmarkingtool.readthedocs.io
 
 Repository (public and linked to readthedocs): https://github.com/DavideDeMarchi/EmissionBenchmarkingTool
