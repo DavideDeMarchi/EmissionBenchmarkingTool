@@ -1,10 +1,10 @@
-.. Delta Tool Online documentation master file, created by
+.. Emission Benchmarking Tool documentation master file, created by
    sphinx-quickstart on Wed Jul  1 08:08:59 2026.
    You can adapt this file completely to your liking, but it should at least
    contain the root `toctree` directive.
 
-Delta Tool Online
-=================
+Emission Benchmarking Tool
+==========================
 
 Delta Tool Online provides a graphical user interface to the Python libraries `fmm_assess: FAIRMODE Modelling-Assessment Evaluation Tool <https://code.europa.eu/jrcairqualitymodelling/deltatool-assessment>`_ and `fmf_eval: FAIRMODE Forecast-Evaluation Tool <https://code.europa.eu/jrcairqualitymodelling/deltatool-forecast>`_, released as open-source on the European Commission platform `code.europa.eu JRC Air Quality Modelling project <https://code.europa.eu/jrcairqualitymodelling>`_.
 
