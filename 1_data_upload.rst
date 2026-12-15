@@ -69,7 +69,7 @@ When a custom raster input file is loaded, the Tool tries to read the geographic
 
    Dialog-box to manually select a geographic coordinate system for the input raster file
 
-Geographic coordinate system can be searched inside this dialog-box also inserting their EPSG code or a partial description, to filter the listed SRS and ease the selection.
+Geographic coordinate system can be searched inside this dialog-box also inserting their EPSG code or a partial description into the "Search" field, to filter the listed SRS and ease the selection.
 
 
 .. _load-single:

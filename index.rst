@@ -12,11 +12,20 @@ As an alternative, it can also be accessed from the home page of the full suite 
 
 When the tool opens, the starting page displays the four main functions of the tool:
 
+* Gridded Data Upload
+* Qualitative Compare
+* Quantitative Compare
+* Inconsistency Detection
+
+.. note::
+
+       Only the first three functions are available at the moment. The Inconsistency Detection page is still in the development phase and will be publicly released during the first half of 2027
+       
 .. figure:: graphics/FirstPage.png
 
    Starting page of the Emission Benchmarching Tool
 
-The four rectangles can be clicked to open the corresponding page. When one of the application page is opened, the main toolbar is displayed on the top bar, which enables the user to easily change the current page.
+The four rectangles can be clicked to open the corresponding page. When one of the application page is opened, the main toolbar is displayed on the top bar, which enables the user to easily navigate through the pages.
 
 .. figure:: graphics/Toolbar.png
    :width: 260px
