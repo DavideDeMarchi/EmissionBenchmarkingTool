@@ -98,10 +98,24 @@ Before proceeing with the data loading, it is important that the correct units o
 The importing function creates layers storing emission masses in Tons per year, so the selected unit of measure for the input raster files defines the conversion to be applied (for instance, if the input files stores kg/year, when importing a layer, the pixel values are divided by 1 million to convert them to Tons/year).
 
 
+To activate the import button (the button displaying the 'Plus' sign just on the right of the "User dataset" dropdown selection), the user must:
+
+* Select a subdataset from the "Subdatasets" dropdown list (in case of an input raster file in NetCDF format)
+* Select one of the bands from the "Bands" dropdown list
+* Select the correct units of measure for the input raster file data
+* Select a valid EPSG code for the geographic coordinate system of the input raster file
+* Insert or select a name for its custom dataset (for instance "dataset1" in the figure that follows)
+* Select the destination year on the horizontal list of years (just below the "User dataset" dropdown selection)
+* Select a combination of pollutant and sector from the bidimensional matrix of sector letters (PM10/F in the figure that follows)
+
+When all these conditions are met, the import buttons is activated. By clicking the 'Plus' sign button, the layer is created and the corresponding year/pollutant/sector background will become green.
+
 .. figure:: graphics/LoadingSingle.png
 
    Loading of a single layer
 
+
+When a layer is imported, by selecting it, the preview button becomes active (the 'Eye' icon). By clicking this button, the selected layer is displayed in an overlapped dialog-box, as shown in the figure that follows. In the preview dialog-box the slider on the left-bottom side of the map enables the change of the opacity, to allow for an accurate evaluation of the overlapping of the imported layer with the background basemap.
 
 .. figure:: graphics/LoadingPreview.png
 
