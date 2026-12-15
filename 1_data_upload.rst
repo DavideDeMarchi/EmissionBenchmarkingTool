@@ -7,7 +7,7 @@ Gridded Data Upload
 Upload interface
 ----------------
 
-The interface for uploading your dataset inside the Emission Benchmarking Tool is made up of two parts: 
+The interface for uploading your dataset inside the Emission Benchmarking Tool is made up of two parts, separated by a vertical line: 
 
 * on the left part, the input emission file can be selected from the local disk of the user's PC, the geographic coordinate system (SRS) can be inserted (if not guessed autonomously by the tool), and other input parameters can be selected.
 
@@ -133,5 +133,6 @@ Bulk upload
 
 
 .. figure:: graphics/LoadingBulkFilter.png
+   :width: 400px
 
    Filter the bulk layers to upload
