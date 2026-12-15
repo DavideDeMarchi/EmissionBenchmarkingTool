@@ -33,7 +33,7 @@ Clicking the central line (labeled "Click to select a raster file") allows the u
 
 After the loading ends, the OK button on the bottom of the input selection dialog-box is enabled and by clicking on it, the uploaded file is stored into the server storage memory. If the file is correctly georefenced, the tool is able to select the appropriate EPSG code of the correspondant geographic coordinate system (displayed on the "EPSG code" input field). In case of need, the user can manually select a different coordinate system, by clicking on the "Select from list..." button, as explained in the :ref:`load-srs` chapter below.
 
-As an alternative, the Emission Benchmarching Tool comes with a sample dataset that can be loaded in the user space by simply clicking on the "Load sample input file" button. This can be useful to test the tool function even if a custom dataset is not available, or to better understand the input format accepted by the Tool. The sample input file is a NetCDF file from the CAMS-REG-ANT (Copernicus Atmosphere Monitoring Service Regional Anthropogenic) emission inventory, containing 0.1° x 0.1° PM10 emissions data.
+As an alternative, the Emission Benchmarking Tool comes with a sample dataset that can be loaded in the user space by simply clicking on the "Load sample input file" button. This can be useful to test the tool function even if a custom dataset is not available, or to better understand the input format accepted by the Tool. The sample input file is a NetCDF file from the CAMS-REG-ANT (Copernicus Atmosphere Monitoring Service Regional Anthropogenic) emission inventory, containing 0.1° x 0.1° PM10 emissions data.
 
 
 Inspect medatata and select SRS
@@ -76,6 +76,16 @@ Geographic coordinate system can be searched inside this dialog-box, by insertin
 
 Load a single layer
 -------------------
+
+.. important::
+
+      In the Emission Benchmarking Tool these terms are used to qualify the uploaded data components:
+      
+      * layer: a single bidimensional matrix containing emissions quantities in Ton per year for a specific combination of year/pollutant/sector
+
+
+.. figure:: graphics/LoadingUnits.png
+
 
 .. figure:: graphics/LoadingSingle.png
 

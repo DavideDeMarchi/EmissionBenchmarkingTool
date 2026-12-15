@@ -15,15 +15,15 @@ When the tool opens, the starting page displays the four main functions of the t
 * :ref:`Gridded Data Upload`
 * :ref:`Qualitative Compare`
 * :ref:`Quantitative Compare`
-* :ref:`Inconsistency Detection`
+* :ref:`Large Inconsistency Detection Tool`
 
 .. note::
 
-       Only the first three functions are available at the moment. The Inconsistency Detection page is still in the development phase and will be publicly released during the first half of 2027
+       Only the first three functions are available at the moment. The Large Inconsistency Detection Tool page is still in the development phase and will be publicly released during the first half of 2027
        
 .. figure:: graphics/FirstPage.png
 
-   Starting page of the Emission Benchmarching Tool
+   Starting page of the Emission Benchmarking Tool
 
 The four rectangles can be clicked to open the corresponding page. When one of the application page is opened, the main toolbar is displayed on the top bar, which enables the user to easily navigate through the pages.
 
@@ -32,6 +32,12 @@ The four rectangles can be clicked to open the corresponding page. When one of t
    :align: center
    
    Main toolbar for easy switching among the four main functions
+
+
+.. important::
+
+      The Emission Benchmarking Tool aderes
+      
 
 .. toctree::
    :maxdepth: 3
