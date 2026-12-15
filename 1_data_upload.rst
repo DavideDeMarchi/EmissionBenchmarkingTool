@@ -81,10 +81,17 @@ Load a single layer
 
       In the Emission Benchmarking Tool these terms are used to qualify the uploaded data components:
       
-      * layer: a single bidimensional matrix containing emissions quantities in Ton per year for a specific combination of year/pollutant/sector
+      * **layer**: a single bidimensional matrix containing emissions mass in Tons per year for a specific combination of year/pollutant/sector
+      * **dataset**: a set of layers 
+      * **custom dataset**: a set of layers loaded by a user from one or more input raster files (user can create one or more datasets)
+      * **standard dataset**: a dataset preloaded inside the Emission Benchmarking Tool (currently EMEP, EDGAR and CAMS)
+      
+      The comparison functions, both qualitative and quantitative, compare two layers, where each of the layers can belong or to a **custom dataset** or to a **standard dataset**.
 
 
 .. figure:: graphics/LoadingUnits.png
+
+   Selection of the units of measure for an input raster file
 
 
 .. figure:: graphics/LoadingSingle.png
