@@ -12,10 +12,10 @@ As an alternative, it can also be accessed from the home page of the full suite 
 
 When the tool opens, the starting page displays the four main functions of the tool:
 
-* Gridded Data Upload
-* Qualitative Compare
-* Quantitative Compare
-* Inconsistency Detection
+* `Gridded Data Upload <Gridded Data Upload_>`_
+* `Qualitative Compare <Qualitative Compare_>`_
+* `Quantitative Compare <Quantitative Compare_>`_
+* `Inconsistency Detection <Inconsistency Detection_>`_
 
 .. note::
 

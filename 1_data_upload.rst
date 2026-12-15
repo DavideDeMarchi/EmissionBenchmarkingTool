@@ -79,7 +79,12 @@ Load a single layer
 
 .. figure:: graphics/LoadingSingle.png
 
+   Loading of a single layer
+
+
 .. figure:: graphics/LoadingPreview.png
+
+   Geographic preview of a loaded emission layer
 
 
 .. _load-bulk:
@@ -89,4 +94,9 @@ Bulk upload
 
 .. figure:: graphics/LoadingBulk.png
 
+   Bulk loading of many layers from thecurrent input raster file
+
+
 .. figure:: graphics/LoadingBulkFilter.png
+
+   Filter the bulk layers to upload
