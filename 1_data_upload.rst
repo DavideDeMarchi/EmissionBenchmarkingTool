@@ -89,7 +89,7 @@ Load a single layer
       The comparison functions, both qualitative and quantitative, compare two layers, where one layer can belong or to a **custom dataset** or to a **standard dataset**. So it is possible to compare two custom layers, or two standard layers or one custom layer with a standard one.
 
 
-Before proceeing with the data loading, it is important that the correct units of measures are selected from the left part of the data loading interface:
+Before proceeding with the data loading, it is important that the correct units of measures are selected from the left part of the data loading interface:
 
 .. figure:: graphics/LoadingUnits.png
 
@@ -129,7 +129,7 @@ Bulk upload
 
 .. figure:: graphics/LoadingBulk.png
 
-   Bulk loading of many layers from thecurrent input raster file
+   Bulk loading of many layers from the current input raster file
 
 
 .. figure:: graphics/LoadingBulkFilter.png
