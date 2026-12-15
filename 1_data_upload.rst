@@ -29,14 +29,30 @@ To upload an emission file, click on the "Gridded data upload" button displayed 
 
    Dialog-box for the selection of the input emission raster file
 
-Clicking the central line (labeled "Click to select a raster file") allows the user to select a NetCDF or GeoTIFF raster file from their local PC. After the loading ends, the OK button on the bottom of the input selection dialog-box is enabled and by clicking on it, the uploaded file is stored into the server storage memory. If the file is correctly georefenced, the tool is able to select the appropriate EPSG code of the correspondant geographic coordinate system (displayed on the "EPSG code" input field). In case of need, the user can manually select a different coordinate system, by clicking on the "Select from list..." button, as explained in the :ref:`load-srs` chapter below
+Clicking the central line (labeled "Click to select a raster file") allows the user to select a NetCDF or GeoTIFF raster file from their local PC. 
+
+After the loading ends, the OK button on the bottom of the input selection dialog-box is enabled and by clicking on it, the uploaded file is stored into the server storage memory. If the file is correctly georefenced, the tool is able to select the appropriate EPSG code of the correspondant geographic coordinate system (displayed on the "EPSG code" input field). In case of need, the user can manually select a different coordinate system, by clicking on the "Select from list..." button, as explained in the :ref:`load-srs` chapter below.
+
+As an alternative, the Emission Benchmarching Tool comes with a sample dataset that can be loaded in the user space by simply clicking on the "Load sample input file" button. This can be useful to test the tool function even if a custom dataset is not available, or to better understand the input formataccepted by the Tool. The sample input file is a NetCDF file from the CAMS-REG-ANT (Copernicus Atmosphere Monitoring Service Regional Anthropogenic) emission inventory, containing 0.1° x 0.1° PM10 emissions data.
 
 
 Inspect medatata and select SRS
 -------------------------------
 
+Before proceeding with the data upload, it is important to inspect the metadata of the selected input raster file to confirm the specific year, pollutant, and sector the data represent. At the same time, selecting the appropriate geographic coordinate system is crucial to load the input data correctly. These steps are described in greater detail in the following two subchapters.
+
 Inspect metadata to understand year/pollutant/sector
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+After an input file is loaded, the "File metadata" dropdown button enables the user to view the metadata information that are stored inside the file itself. In general these information contain the names of the subdatasets present in the input file (for instance in case of NetCDF data format), or other important information that must be known before proceeding with the data upload. When a subdataset is selected, the "Subdataset metadata" dropdown becomes visible exactly to the right of the "File metadata" dropdown. This second button can be clicked to read the specific metadata information for the selected subdataset.
+
+ .. note::
+
+       In case of an input file in NetCDF format, many subdatasets can be present. For instance, in the files from the CAMS emission inventories, each sector is stored in a specific subdataset (named A_PublicPower, B_Industry, etc...). For input files in GeoTIFF format, no subdataset is available.
+
+
+Metadata can contain information regarding the pollutant, the year, the specific sector and must be consulted before proceeding with the finalization of the upload procedure, in order to be sure to load the correct layer of information for the combination year/pollutant/sector selected in the right part of the upload interface.
+
 
 .. figure:: graphics/LoadingMetadata.png
 
