@@ -14,11 +14,15 @@ When the tool opens, the starting page displays the four main functions of the t
 
 .. figure:: graphics/FirstPage.png
 
+   Starting page of the Emission Benchmarching Tool
+
 The four rectangles can be clicked to open the corresponding page. When one of the application page is opened, the main toolbar is displayed on the top bar, which enables the user to easily change the current page.
 
 .. figure:: graphics/Toolbar.png
    :width: 260px
    :align: center
+   
+   Main toolbar for easy switching among the four main functions
 
 .. toctree::
    :maxdepth: 3

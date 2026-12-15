@@ -17,6 +17,8 @@ The interface for uploading your dataset inside the Emission Benchmarking Tool i
 
 .. figure:: graphics/LoadingMain.png
 
+   The upload interface: select input file on the left, select destination year/pollutant/sector on the right
+
 
 Select your dataset
 -------------------
@@ -24,6 +26,8 @@ Select your dataset
 To upload an emission file, click on the "Gridded data upload" button displayed on the previous figure. This opens the dialog-box shown below:
 
 .. figure:: graphics/LoadingSelect.png
+
+   Dialog-box for the selection of the input emission raster file
 
 Clicking the central line (labeled "Click to select a raster file") allows the user to select a NetCDF or GeoTIFF raster file from their local PC. After the loading ends, the OK button on the bottom of the input selection dialog-box is enabled and by clicking on it, the uploaded file is stored into the server storage memory. If the file is correctly georefenced, the tool is able to select the appropriate EPSG code of the correspondant geographic coordinate system (displayed on the "EPSG code" input field). In case of need, the user can manually select a different coordinate system, by clicking on the "Select from list..." button, as explained in the :ref:`load-srs` chapter below
 
