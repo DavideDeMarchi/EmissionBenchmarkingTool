@@ -33,7 +33,7 @@ Clicking the central line (labeled "Click to select a raster file") allows the u
 
 After the loading ends, the OK button on the bottom of the input selection dialog-box is enabled and by clicking on it, the uploaded file is stored into the server storage memory. If the file is correctly georefenced, the tool is able to select the appropriate EPSG code of the correspondant geographic coordinate system (displayed on the "EPSG code" input field). In case of need, the user can manually select a different coordinate system, by clicking on the "Select from list..." button, as explained in the :ref:`load-srs` chapter below.
 
-As an alternative, the Emission Benchmarching Tool comes with a sample dataset that can be loaded in the user space by simply clicking on the "Load sample input file" button. This can be useful to test the tool function even if a custom dataset is not available, or to better understand the input formataccepted by the Tool. The sample input file is a NetCDF file from the CAMS-REG-ANT (Copernicus Atmosphere Monitoring Service Regional Anthropogenic) emission inventory, containing 0.1° x 0.1° PM10 emissions data.
+As an alternative, the Emission Benchmarching Tool comes with a sample dataset that can be loaded in the user space by simply clicking on the "Load sample input file" button. This can be useful to test the tool function even if a custom dataset is not available, or to better understand the input format accepted by the Tool. The sample input file is a NetCDF file from the CAMS-REG-ANT (Copernicus Atmosphere Monitoring Service Regional Anthropogenic) emission inventory, containing 0.1° x 0.1° PM10 emissions data.
 
 
 Inspect medatata and select SRS
@@ -48,20 +48,28 @@ After an input file is loaded, the "File metadata" dropdown button enables the u
 
  .. note::
 
-       In case of an input file in NetCDF format, many subdatasets can be present. For instance, in the files from the CAMS emission inventories, each sector is stored in a specific subdataset (named A_PublicPower, B_Industry, etc...). For input files in GeoTIFF format, no subdataset is available.
+       In case of an input file in NetCDF format, many subdatasets can be present. For instance, inside the files from the CAMS emission inventories, each sector is stored in a specific subdataset (named *A_PublicPower*, *B_Industry*, etc...). For input files in GeoTIFF format, no subdataset is available.
 
 
-Metadata can contain information regarding the pollutant, the year, the specific sector and must be consulted before proceeding with the finalization of the upload procedure, in order to be sure to load the correct layer of information for the combination year/pollutant/sector selected in the right part of the upload interface.
-
+Metadata can contain information regarding the pollutant, the year, the specific sector and must be consulted before proceeding with the finalization of the upload procedure, in order to be sure to load the correct layer of information for the combination of year/pollutant/sector selected in the right part of the upload interface.
 
 .. figure:: graphics/LoadingMetadata.png
+
+   Display of file metadata
+   
 
 .. _load-srs:
 
 Manually select a geographic coordinate system
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+When a custom raster input file is loaded, the Tool tries to read the geographic coordinate system (SRS) that the raster uses to correctly georeference its data. The guessed SRS is displayed in the "EPSG code" field in the form of an integer number (for example *4326* means the standard code for the World Geodetic System 1984 geographic coordinate system, which locates points on Earth using latitude and longitude in degrees). In case the user knows that this information is not correct, by clicking on the "Select from list..." button, a dialog-box is opened that displays a list of the most common european coordinate system, as shown in the following figure:
+
 .. figure:: graphics/LoadingSRS.png
+
+   Dialog-box to manually select a geographic coordinate system for the input raster file
+
+Geographic coordinate system can be searched inside this dialog-box also inserting their EPSG code or a partial description, to filter the listed SRS and ease the selection.
 
 
 .. _load-single:
