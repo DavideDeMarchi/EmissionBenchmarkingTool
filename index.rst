@@ -10,7 +10,7 @@ The Emission Benchmarking Tool can accessed by loading this page: `Emission Tool
 
 As an alternative, it can also be accessed from the home page of the full suite of JRC FAIRMODE tools: `Fairmode Home Portal <https://jeodpp.jrc.ec.europa.eu/eu/vaas/voila/render/fairmode/fairmode/home.ipynb>`_
 
-When the tool starts, the starting page displays the four main functions of the tool:
+When the tool opens, the starting page displays the four main functions of the tool:
 
 .. figure:: graphics/FirstPage.png
 
