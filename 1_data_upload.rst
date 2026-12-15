@@ -84,14 +84,18 @@ Load a single layer
       * **layer**: a single bidimensional matrix containing emissions mass in Tons per year for a specific combination of year/pollutant/sector
       * **dataset**: a set of layers 
       * **custom dataset**: a set of layers loaded by a user from one or more input raster files (user can create one or more datasets)
-      * **standard dataset**: a dataset preloaded inside the Emission Benchmarking Tool (currently EMEP, EDGAR and CAMS)
+      * **standard dataset**: a dataset preloaded inside the Emission Benchmarking Tool (currently EMEP, EDGAR and CAMS for multiple year and almost all pollutants/sectors combinations available)
       
-      The comparison functions, both qualitative and quantitative, compare two layers, where each of the layers can belong or to a **custom dataset** or to a **standard dataset**.
+      The comparison functions, both qualitative and quantitative, compare two layers, where one layer can belong or to a **custom dataset** or to a **standard dataset**. So it is possible to compare two custom layers, or two standard layers or one custom layer with a standard one.
 
+
+Before proceeing with the data loading, it is important that the correct units of measures are selected from the left part of the data loading interface:
 
 .. figure:: graphics/LoadingUnits.png
 
    Selection of the units of measure for an input raster file
+
+The importing function creates layers storing emission masses in Tons per year, so the selected unit of measure for the input raster files defines the conversion to be applied (for instance, if the input files stores kg/year, when importing a layer, the pixel values are divided by 1 million to convert them to Tons/year).
 
 
 .. figure:: graphics/LoadingSingle.png
