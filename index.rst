@@ -14,10 +14,10 @@ When the tool starts, the starting page displays the four main functions of the 
 
 .. figure:: graphics/FirstPage.png
 
-The four rectangle can be clicked toopen the corresponding page. When one of the application page is opened, on the top bar the main toolbar is displayed, which enables the user to easily change the current page.
+The four rectangles can be clicked to open the corresponding page. When one of the application page is opened, the main toolbar is displayed on the top bar, which enables the user to easily change the current page.
 
 .. figure:: graphics/Toolbar.png
-   :width: 300px
+   :width: 260px
    :align: center
 
 .. toctree::
