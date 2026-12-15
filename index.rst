@@ -36,8 +36,39 @@ The four rectangles can be clicked to open the corresponding page. When one of t
 
 .. important::
 
-      The Emission Benchmarking Tool aderes
+      The Emission Benchmarking Tool adopts the Gridded Nomenclature For Reporting standard, mapping detailed inventory codes into 12 primary anthropogenic sectors (A–L), plus S for the total emission per pollutant. This is the list of codes and their description:
       
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | GNFR Code             | Description                                                                                            |
+        +=======================+========================================================================================================+
+        | A_PublicPower         | Public electricity and heat production                                                                 |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | B_Industry            | Combustion and industrial processes in manufacturing, refineries, and construction                     |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | C_OtherStationaryComb | Small-scale stationary combustion in commercial, institutional, residential, and agricultural sectors  |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | D_Fugitive            | Fugitive emissions from solid fuels, oil, and natural gas extraction, refining, and storage            |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | E_Solvents            | Domestic and industrial solvent and product use                                                        |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | F_RoadTransport       | Road transport exhaust, fuel evaporation, and tire, brake, and road abrasion                           |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | G_Shipping            | National maritime navigation, inland waterways, and national fishing                                   |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | H_Aviation            | Domestic and international civil aviation landing and take-off (LTO) cycles                            |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | I_Offroad             | Off-road mobile machinery, railways, pipeline transport, and military mobile sources                   |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | J_Waste               | Solid waste disposal, biological treatment, waste incineration, open burning, and wastewater handling  |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | K_AgriLivestock       | Agricultural emissions from livestock, manure management, and sewage sludge/manure applied to soils    |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | L_AgriOther           | Other agricultural activities including inorganic fertilizers, crop residues, field burning, and       |
+        |                       | pesticides                                                                                             |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+        | S_Sum                 | Sum of all sectors                                                                                     |
+        +-----------------------+--------------------------------------------------------------------------------------------------------+
+
 
 .. toctree::
    :maxdepth: 3
