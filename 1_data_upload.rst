@@ -31,7 +31,9 @@ On the right side of the upload interface, a toolbar of buttons is available for
 
 The following table summarizes the function of each button:
 
-.. list-table:: Upload Toolbar Buttons and Functions
+.. rubric::  Upload Toolbar Buttons and Functions
+
+.. list-table::
    :widths: 15 35 50
    :header-rows: 1
 
@@ -40,13 +42,13 @@ The following table summarizes the function of each button:
      - Function
    * - |icon_1|
      - Add layer(s) to current dataset/year
-     - Load a single layer to the user selected dataset or proceed with loading all the filtered bulk layers 
+     - Load a single layer to the user selected dataset or proceed with loading all the filtered bulk layers
    * - |icon_2|
      - Remove current layer from dataset/year
      - Remove the currently selected layer from the user dataset upon user confirmation
    * - |icon_3|
      - Preview currently selected layer on a map
-     - Opens the preview dialog-box to view the currently selected layer on a map (for instance to verify its alignment with the background map. See :ref:`load-single`
+     - Opens the preview dialog-box to view the currently selected layer on a map (for instance to verify its alignment with the background map). See :ref:`load-preview`
    * - |icon_4|
      - Completely remove the current dataset
      - Remove all the layers of the currently selected dataset, upon user confirmation
@@ -55,7 +57,7 @@ The following table summarizes the function of each button:
      - Analyze the input raster file to find which layers can be automatically imported from it. See :ref:`load-bulk`
    * - |icon_6|
      - Filter bulk layers
-     - Filter the possible bulk layers to be imported, before proceeding with the import operation
+     - Filter the possible bulk layers to be imported, before proceeding with the import operation. See :ref:`load-bulk-filter`
 
 .. Image definitions
 .. |icon_1| image:: graphics/LoadingButton1.png
@@ -196,6 +198,7 @@ Bulk upload
 
    Bulk loading of many layers from the current input raster file
 
+.. _load-bulk-filter:
 
 .. figure:: graphics/LoadingBulkFilter.png
    :width: 400px
