@@ -20,6 +20,63 @@ The interface for uploading your dataset inside the Emission Benchmarking Tool i
    The upload interface: select input file on the left, select destination year/pollutant/sector on the right
 
 
+Upload toolbar buttons
+----------------------
+
+On the right side of the upload interface, a toolbar of buttons is available for the loading functions. Here a description of the buttons:
+
+.. figure:: graphics/LoadingToolbar.png
+
+   The buttons of the upload toolbar
+
+The following table summarizes the function of each button:
+
+.. list-table:: Upload Toolbar Buttons and Functions
+   :widths: 15 85
+   :header-rows: 1
+
+   * - Button
+     - Description
+   * - |icon_1|
+     - Add layer to current dataset/year
+   * - |icon_2|
+     - Remove current layer from dataset/year
+   * - |icon_3|
+     - Preview currently selected layer on a map
+   * - |icon_4|
+     - Completely remove the current dataset
+   * - |icon_5|
+     - Bulk add multiple layers
+   * - |icon_6|
+     - Filter bulk layers
+
+.. Image definitions
+.. |icon_1| image:: graphics/LoadingButton1.png
+   :width: 24px
+   :alt: Add layer to current dataset/year
+
+.. |icon_2| image:: graphics/LoadingButton2.png
+   :width: 24px
+   :alt: Remove current layer from dataset/year
+
+.. |icon_3| image:: graphics/LoadingButton3.png
+   :width: 24px
+   :alt: Preview currently selected layer on a map
+
+.. |icon_4| image:: graphics/LoadingButton4.png
+   :width: 24px
+   :alt: Completely remove the current dataset
+
+.. |icon_5| image:: graphics/LoadingButton5.png
+   :width: 24px
+   :alt: Bulk add multiple layers
+
+.. |icon_6| image:: graphics/LoadingButton6.png
+   :width: 24px
+   :alt: Filter bulk layers
+
+
+
 Select your dataset
 -------------------
 
@@ -112,7 +169,7 @@ When all these conditions are met, the import buttons is activated. By clicking 
 
 .. figure:: graphics/LoadingSingle.png
 
-   Loading of a single layer: all conditions are met for the 'Plus' button to be activated, as highlighted by the red ellipes
+   Loading of a single layer: all conditions are met for the 'Plus' button to be activated, as highlighted by the red ellipses
 
 
 When a layer is imported, by selecting it, the preview button becomes active (the 'Eye' icon). By clicking this button, the selected layer is displayed in an overlapped dialog-box, as shown in the figure that follows. In the preview dialog-box the slider on the left-bottom side of the map enables the change of the opacity, to allow for an accurate evaluation of the overlapping of the imported layer with the background basemap.
