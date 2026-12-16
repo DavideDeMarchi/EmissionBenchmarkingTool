@@ -37,42 +37,49 @@ The following table summarizes the function of each button:
 
    * - Button
      - Description
+     - Function
    * - |icon_1|
-     - Add layer to current dataset/year
+     - Add layer(s) to current dataset/year
+     - Load a single layer to the user selected dataset or proceed with loading all the filtered bulk layers 
    * - |icon_2|
      - Remove current layer from dataset/year
+     - Remove the currently selected layer from the user dataset upon user confirmation
    * - |icon_3|
      - Preview currently selected layer on a map
+     - Opens the preview dialog-box to view the currently selected layer on a map (for instance to verify its alignment with the background map. See :ref:`load-single`
    * - |icon_4|
      - Completely remove the current dataset
+     - Remove all the layers of the currently selected dataset, upon user confirmation
    * - |icon_5|
      - Bulk add multiple layers
+     - Analyze the input raster file to find which layers can be automatically imported from it. See :ref:`load-bulk`
    * - |icon_6|
      - Filter bulk layers
+     - Filter the possible bulk layers to be imported, before proceeding with the import operation
 
 .. Image definitions
 .. |icon_1| image:: graphics/LoadingButton1.png
-   :width: 24px
-   :alt: Add layer to current dataset/year
+   :width: 32px
+   :alt: Add layer(s) to current dataset/year
 
 .. |icon_2| image:: graphics/LoadingButton2.png
-   :width: 24px
+   :width: 32px
    :alt: Remove current layer from dataset/year
 
 .. |icon_3| image:: graphics/LoadingButton3.png
-   :width: 24px
+   :width: 32px
    :alt: Preview currently selected layer on a map
 
 .. |icon_4| image:: graphics/LoadingButton4.png
-   :width: 24px
+   :width: 32px
    :alt: Completely remove the current dataset
 
 .. |icon_5| image:: graphics/LoadingButton5.png
-   :width: 24px
+   :width: 32px
    :alt: Bulk add multiple layers
 
 .. |icon_6| image:: graphics/LoadingButton6.png
-   :width: 24px
+   :width: 32px
    :alt: Filter bulk layers
 
 
@@ -171,6 +178,7 @@ When all these conditions are met, the import buttons is activated. By clicking 
 
    Loading of a single layer: all conditions are met for the 'Plus' button to be activated, as highlighted by the red ellipses
 
+.. _load-preview:
 
 When a layer is imported, by selecting it, the preview button becomes active (the 'Eye' icon). By clicking this button, the selected layer is displayed in an overlapped dialog-box, as shown in the figure that follows. In the preview dialog-box the slider on the left-bottom side of the map enables the change of the opacity, to allow for an accurate evaluation of the overlapping of the imported layer with the background basemap.
 
