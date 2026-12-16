@@ -174,7 +174,7 @@ To activate the "Add layer" button |icon_1| (the button displaying the 'Plus' si
 * Select the destination year on the horizontal list of years (just below the "User dataset" dropdown selection)
 * Select a combination of pollutant and sector from the bidimensional matrix of sector letters (PM10/F in the figure that follows)
 
-When all these conditions are met, the import buttons is activated. By clicking the 'Plus' sign button, the layer is created and the corresponding year/pollutant/sector background will be coloured in pale green.
+When all these conditions are met, the import buttons is activated. By clicking the 'Plus' sign button  |icon_1|, the layer is created and the corresponding year/pollutant/sector background will be coloured in pale green.
 
 .. figure:: graphics/LoadingSingle.png
 
@@ -195,14 +195,14 @@ Loading layers one-by-one can be a boring and error-prone activity. For this rea
 * The reference date for the calculation of the year to which the emission dataset refers must be written in the **time#units** standard variable as a string in the form "days since " followed by the starting date (for example "days since 1850-01-01 00:00")
 * The variable **NETCDF_DIM_time** must contain an integer representing the number of days from the reference date of the first day of the year to which the dataset refers
 
-When the "Bulk add multiple layers" button is clicked, the Tool analyzes the current input raster file and, for each of its subdatasets and for each of the respective bands, it verifies if all the above mentioned conditions are met. The number of bands that satisfy the conditions are then listed in a small legend at the right of the button itself, using a two color legend: **orange** for the number of layers that can be safely imported (they will fall into combinations of year/pollutant/sector that are not already occupied for the currently selected user dataset) and in **red** for the number of layers that, if imported, will overlap combinations of year/pollutant/sector that are already present in the currently selected use dataset). An example of the result of this analysis is shown in the following figure:
+When the "Bulk add multiple layers" button |icon_5| is clicked, the Tool analyzes the current input raster file and, for each of its subdatasets and for each of the respective bands, it verifies if all the above mentioned conditions are met. When the analysis si terminated, the "Bulk add multiple layers" button |icon_5| is displayed in orange colour, and the number of bands that satisfy the conditions are then listed in a small legend at the right of the button itself, using a two color legend: **orange** for the number of layers that can be safely imported (they will fall into combinations of year/pollutant/sector that are not already occupied for the currently selected user dataset) and in **red** for the number of layers that, if imported, will overlap combinations of year/pollutant/sector that are already present in the currently selected use dataset). An example of the result of this analysis is shown in the following figure:
     
 .. figure:: graphics/LoadingBulk.png
 
    Bulk loading of many layers from the current input raster file: the layers ready to be imported are displayed in red or yellow in the year/pollutant/sector matrix
 
 
-After the analysis fase, the user can click on the "Filter bulk layers" button to exclude some of the layers from the import (for instance those that overlap with layers already loaded). This button opens a dialog-box displaying all the importable layers in a multi-level tree structure where each of the item can be selected/deselected, as shown in the following fugure:
+After the analysis fase, the user can click on the "Filter bulk layers" button |icon_6| to exclude some of the layers from the import (for instance those that overlap with layers already loaded). This button opens a dialog-box displaying all the importable layers in a multi-level tree structure where each of the item can be selected/deselected, as shown in the following fugure:
 
 .. _load-bulk-filter:
 
@@ -212,7 +212,9 @@ After the analysis fase, the user can click on the "Filter bulk layers" button t
    Filter the bulk layers to upload
    
 
-When the layers to import have been defined (and possibly filtered), the user can click the "Add bulk layers" button (the one near the "User dataset" dropdown list) to proceed with the import.
+When the layers to import have been defined (and possibly filtered), the user can click the "Add bulk layers" button |icon_1| (the one near the "User dataset" dropdown list) to proceed with the import.
+
+If the user decides to not proceed with the import, by simply clicking the orange "Bulk add multiple layers" button |icon_5| will deactivate the bulk upload procedure and remove the visualization of the layers in orange and red in the legend and in the year/pollutant/sector matrix.
 
    
 .. _load-preview:
@@ -220,7 +222,7 @@ When the layers to import have been defined (and possibly filtered), the user ca
 Imported layers preview
 -----------------------
 
-When a layer is imported, by selecting it, the preview button becomes active (the 'Eye' icon). By clicking this button, the selected layer is displayed in an overlapped dialog-box, as shown in the figure that follows. In the preview dialog-box the slider on the left-bottom side of the map enables the change of the opacity, to allow for an accurate evaluation of the overlapping of the imported layer with the background basemap.
+When a layer is imported, by selecting it, the preview button becomes active |icon_3| (the 'Eye' icon). By clicking this button, the selected layer is displayed in an overlapped dialog-box, as shown in the figure that follows. In the preview dialog-box the slider on the left-bottom side of the map enables the change of the opacity, to allow for an accurate evaluation of the overlapping of the imported layer with the background basemap.
 
 .. figure:: graphics/LoadingPreview.png
 
