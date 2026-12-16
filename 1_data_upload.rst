@@ -108,11 +108,11 @@ To activate the import button (the button displaying the 'Plus' sign just on the
 * Select the destination year on the horizontal list of years (just below the "User dataset" dropdown selection)
 * Select a combination of pollutant and sector from the bidimensional matrix of sector letters (PM10/F in the figure that follows)
 
-When all these conditions are met, the import buttons is activated. By clicking the 'Plus' sign button, the layer is created and the corresponding year/pollutant/sector background will become green.
+When all these conditions are met, the import buttons is activated. By clicking the 'Plus' sign button, the layer is created and the corresponding year/pollutant/sector background will be coloured in pale green.
 
 .. figure:: graphics/LoadingSingle.png
 
-   Loading of a single layer
+   Loading of a single layer: all conditions are met for the 'Plus' button to be activated, as highlighted by the red ellipes
 
 
 When a layer is imported, by selecting it, the preview button becomes active (the 'Eye' icon). By clicking this button, the selected layer is displayed in an overlapped dialog-box, as shown in the figure that follows. In the preview dialog-box the slider on the left-bottom side of the map enables the change of the opacity, to allow for an accurate evaluation of the overlapping of the imported layer with the background basemap.
