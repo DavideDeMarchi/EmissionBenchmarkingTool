@@ -195,14 +195,14 @@ Loading layers one-by-one can be a boring and error-prone activity. For this rea
 * The reference date for the calculation of the year to which the emission dataset refers must be written in the **time#units** standard variable as a string in the form "days since " followed by the starting date (for example "days since 1850-01-01 00:00")
 * The variable **NETCDF_DIM_time** must contain an integer representing the number of days from the reference date of the first day of the year to which the dataset refers
 
-When the "Bulk add multiple layers" button is clicked, the Tool analyzes the current input raster file and, for each of its subdatasets and for each of the respective bands, verifys if all the above mentioned conditions are met. All the bands that satisfy the conditions are then listed in a small legend at the right of the button itself, using a two color legend: **orange** for the layers that can be safely imported (they will fall into combinations of year/pollutant/sector that is currently not already occupied for the currently selected user dataset) and in **red** for the layers that, if imported, will overlap combinations of year/pollutant/sector that are already present in the currently selected use dataset). An example of the result of this analysis is shown in the following figure:
+When the "Bulk add multiple layers" button is clicked, the Tool analyzes the current input raster file and, for each of its subdatasets and for each of the respective bands, it verifies if all the above mentioned conditions are met. The number of bands that satisfy the conditions are then listed in a small legend at the right of the button itself, using a two color legend: **orange** for the number of layers that can be safely imported (they will fall into combinations of year/pollutant/sector that are not already occupied for the currently selected user dataset) and in **red** for the number of layers that, if imported, will overlap combinations of year/pollutant/sector that are already present in the currently selected use dataset). An example of the result of this analysis is shown in the following figure:
     
 .. figure:: graphics/LoadingBulk.png
 
    Bulk loading of many layers from the current input raster file
 
 
-After the analysis fase, the user can click on the "Filter bulk layers" button to exclude some of the layers fromthe import (for instance those that overlapped with layers already loaded). This button opens a dialog-box displaying all the importable layers in a multi-lavel tree structure where each of the items can be selected/deselected, as shown in the following fugure:
+After the analysis fase, the user can click on the "Filter bulk layers" button to exclude some of the layers from the import (for instance those that overlap with layers already loaded). This button opens a dialog-box displaying all the importable layers in a multi-level tree structure where each of the item can be selected/deselected, as shown in the following fugure:
 
 .. _load-bulk-filter:
 
@@ -211,8 +211,8 @@ After the analysis fase, the user can click on the "Filter bulk layers" button t
 
    Filter the bulk layers to upload
    
-   
-When the layers to import have been defined (or filtered), the user can click the "Add bulk layers" button (the one near tjhe "user dataset dropdown list) to proceed with the import.
+
+When the layers to import have been defined (and possibly filtered), the user can click the "Add bulk layers" button (the one near the "User dataset" dropdown list) to proceed with the import.
 
    
 .. _load-preview:
