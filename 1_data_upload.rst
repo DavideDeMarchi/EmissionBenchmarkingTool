@@ -32,7 +32,7 @@ On the right side of the upload interface, a toolbar of buttons is available for
 The following table summarizes the function of each button:
 
 .. list-table:: Upload Toolbar Buttons and Functions
-   :widths: 15 85
+   :widths: 15 35 50
    :header-rows: 1
 
    * - Button
