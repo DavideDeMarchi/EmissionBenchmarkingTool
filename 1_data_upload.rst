@@ -41,7 +41,7 @@ The following table summarizes the function of each button:
      - Description
      - Function
    * - |icon_1|
-     - Add layer(s) to current dataset/year
+     - Add layer (or Add bulk layers) to the current dataset/year
      - Load a single layer to the user selected dataset or proceed with loading all the filtered bulk layers
    * - |icon_2|
      - Remove current layer from dataset/year
@@ -62,7 +62,7 @@ The following table summarizes the function of each button:
 .. Image definitions
 .. |icon_1| image:: graphics/LoadingButton1.png
    :width: 32px
-   :alt: Add layer(s) to current dataset/year
+   :alt: Add layer (or Add bulk layers) to the current dataset/year
 
 .. |icon_2| image:: graphics/LoadingButton2.png
    :width: 32px
@@ -99,7 +99,7 @@ Clicking the central line (labeled "Click to select a raster file") allows the u
 
 After the loading ends, the OK button on the bottom of the input selection dialog-box is enabled and by clicking on it, the uploaded file is stored into the server storage memory. If the file is correctly georefenced, the tool is able to select the appropriate EPSG code of the correspondant geographic coordinate system (displayed on the "EPSG code" input field). In case of need, the user can manually select a different coordinate system, by clicking on the "Select from list..." button, as explained in the :ref:`load-srs` chapter below.
 
-As an alternative, the Emission Benchmarking Tool comes with a sample dataset that can be loaded in the user space by simply clicking on the "Load sample input file" button. This can be useful to test the tool function even if a custom dataset is not available, or to better understand the input format accepted by the Tool. The sample input file is a NetCDF file from the CAMS-REG-ANT (Copernicus Atmosphere Monitoring Service Regional Anthropogenic) emission inventory, containing 0.1° x 0.1° PM10 emissions data.
+As an alternative, the Emission Benchmarking Tool comes with a sample dataset that can be loaded in the user space by simply clicking on the "Load sample input file" button. This can be useful to test the Tool's functions even if a custom dataset is not available, or to better analyze the input format accepted by the Tool. The sample input file is a NetCDF file from the CAMS-REG-ANT (Copernicus Atmosphere Monitoring Service Regional Anthropogenic) emission inventory, containing 0.1° x 0.1° PM10 emissions data.
 
 
 Inspect medatata and select SRS
@@ -107,8 +107,8 @@ Inspect medatata and select SRS
 
 Before proceeding with the data upload, it is important to inspect the metadata of the selected input raster file to confirm the specific year, pollutant, and sector the data represent. At the same time, selecting the appropriate geographic coordinate system is crucial to load the input data correctly. These steps are described in greater detail in the following two subchapters.
 
-Inspect metadata to understand year/pollutant/sector
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Inspect metadata to assess year/pollutant/sector
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 After an input file is loaded, the "File metadata" dropdown button enables the user to view the metadata information that are stored inside the file itself. In general these information contain the names of the subdatasets present in the input file (for instance in case of NetCDF data format), or other important information that must be known before proceeding with the data upload. When a subdataset is selected, the "Subdataset metadata" dropdown becomes visible exactly to the right of the "File metadata" dropdown. This second button can be clicked to read the specific metadata information for the selected subdataset.
 
@@ -186,6 +186,15 @@ When all these conditions are met, the import buttons is activated. By clicking 
 Bulk upload 
 -----------
 
+Loading layers one-by-one can be a boring and error-prone activity. For this reason a "Bulk Upload" function has been added to the Emission Benchmarking Tool: it allows the user to upload multiple layers from an single input raster file. The limitation is that the input raster file should be written in NetCDF format and with a structure that is "similar" to the structure of a CAMS dataset. In particular the conditions to be met to allow for bulk upload are:
+
+* The input raster file currently loaded must be in **NetCDF format**.
+* The subdataset of the input raster format must represent the **sector and the first letter in the name of the subdataset** must be one of the 13 letters (A-L or S). For example "A_PublicPower".
+* Each subdataset must contain a variable named **long_name** containing exactly the string "Emission of " followed by the name of the pollutant ("co", "nh3", "nmvoc", "nox", "pm2_5", "pm10" or "sox")
+* The units of measure must be written inside a variable named **units** in each of the subdatasets (possible values are "Ton", "Kton", "Tg" or "kg" respectively for Tonnes, KiloTonnes, Teragrams and Kilograms. All possible uppercase/lowercase variants are tolerated)
+* The reference date for the calculation of the year to which the emission dataset refers must be written in the **time#units** standard variable as a string in the form "days since " followed by the starting date (for example "days since 1850-01-01 00:00")
+* The variable **NETCDF_DIM_time** must contain an integer representing the number of days from the reference date of the first day of the year to which the dataset refers
+    
 .. figure:: graphics/LoadingBulk.png
 
    Bulk loading of many layers from the current input raster file
