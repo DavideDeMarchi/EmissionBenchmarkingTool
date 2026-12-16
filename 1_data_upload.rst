@@ -48,7 +48,7 @@ The following table summarizes the function of each button:
      - Remove the currently selected layer from the user dataset upon user confirmation
    * - |icon_3|
      - Preview currently selected layer on a map
-     - Opens the preview dialog-box to view the currently selected layer on a map (for instance to verify its alignment with the background map). See :ref:`load-preview`
+     - Opens the preview dialog-box to view the currently selected layer on a map (for instance to verify its alignment with the background map). See :ref:`load-show-preview`
    * - |icon_4|
      - Completely remove the current dataset
      - Remove all the layers of the currently selected dataset, upon user confirmation
@@ -180,7 +180,8 @@ When all these conditions are met, the import buttons is activated. By clicking 
 
    Loading of a single layer: all conditions are met for the 'Plus' button to be activated, as highlighted by the red ellipses
 
-.. _load-preview:
+
+.. _load-show-preview:
 
 When a layer is imported, by selecting it, the preview button becomes active (the 'Eye' icon). By clicking this button, the selected layer is displayed in an overlapped dialog-box, as shown in the figure that follows. In the preview dialog-box the slider on the left-bottom side of the map enables the change of the opacity, to allow for an accurate evaluation of the overlapping of the imported layer with the background basemap.
 
@@ -197,6 +198,7 @@ Bulk upload
 .. figure:: graphics/LoadingBulk.png
 
    Bulk loading of many layers from the current input raster file
+
 
 .. _load-bulk-filter:
 
