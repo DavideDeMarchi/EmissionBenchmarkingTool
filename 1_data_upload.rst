@@ -164,7 +164,7 @@ Before proceeding with the data loading, it is important that the correct units 
 The importing function creates layers storing emission masses in Tons per year, so the selected unit of measure for the input raster files defines the conversion to be applied (for instance, if the input files stores kg/year, when importing a layer, the pixel values are divided by 1 million to convert them to Tons/year).
 
 
-To activate the import button (the button displaying the 'Plus' sign just on the right of the "User dataset" dropdown selection), the user must:
+To activate the "Add layer" button |icon_1| (the button displaying the 'Plus' sign just on the right of the "User dataset" dropdown selection), the user must:
 
 * Select a subdataset from the "Subdatasets" dropdown list (in case of an input raster file in NetCDF format)
 * Select one of the bands from the "Bands" dropdown list
@@ -199,7 +199,7 @@ When the "Bulk add multiple layers" button is clicked, the Tool analyzes the cur
     
 .. figure:: graphics/LoadingBulk.png
 
-   Bulk loading of many layers from the current input raster file
+   Bulk loading of many layers from the current input raster file: the layers ready to be imported are displayed in red or yellow in the year/pollutant/sector matrix
 
 
 After the analysis fase, the user can click on the "Filter bulk layers" button to exclude some of the layers from the import (for instance those that overlap with layers already loaded). This button opens a dialog-box displaying all the importable layers in a multi-level tree structure where each of the item can be selected/deselected, as shown in the following fugure:
