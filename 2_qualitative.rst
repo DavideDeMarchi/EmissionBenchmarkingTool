@@ -54,13 +54,13 @@ On the left side of the top bar a small toolbar is displayed, made up of three b
 
    Toolbar icons to switch from layers comparison to single layer display of left or right layer
    
-By default the third button is activated ("Compare left and right grid"), which sets up the comparison of the two selected layers and the presence, on top of the map, of the movable vertical slider. By clicking on the first and second icon of the toolbar, the single layer visualization is activated, respectively on the left or right layer, allowing for the inspection of only one of the two layers.
+By default the third button is activated ("Compare left and right grid"), which sets up the comparison of the two selected layers and the presence, on top of the map, of the movable vertical slider. By clicking on the first or the second icon of the toolbar, the single layer visualization is activated, respectively on the left or right layer, allowing for the inspection of only one of the two layers.
 
-At the lower-left side of the map, a panel displaying the legend is present. It contains a graduated legend of the colors used to represent emission density values. The top and bottom value of the legend are automatically calculated from the mean and standard deviation of the density values of the two selected layers.
+At the lower-left side of the map, a panel displaying the legend is present. It contains a graduated legend of the colors used to represent emission density values. The top and bottom value of the legend are automatically calculated from the mean and standard deviation of the emission density values of the two selected layers.
 
 .. figure:: graphics/QualitativeLegend.png
 
    Lower-left panel: legend and opacity widgets
    
-The opacity slider can be used to apply a general transparency to all the pixels of the two displayed layers, so that the background map can be visible. On the bottom of the panel a on/off switch enables the user to make completely transparent all the pixels that have zero emission density.
+The opacity slider can be used to apply a general transparency to all the pixels of the two displayed layers, so that the background map can be visible. On the bottom of the panel an on/off transparency switch enables the user to make completely transparent all the pixels that have zero emission density.
 
