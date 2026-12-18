@@ -26,7 +26,7 @@ After the selection of one of the available datasets, the list of available year
 
    By selecting CAMS8.1 standard dataset, the available years are shown in green
    
-The selected year is displayed with a black border and the combinations of pollutants and sectors is updated at each selection on the horizontal years list (use the left and right arrows to move beyond the visible years). After the year, the user can select the pollutant on the rows and the sector on the columns of the bidimensional matrix, by simply clicking on one of the green chips (for instance NOx/F in the previous figure). The dropdown list is then updated with the full "path" of the selected layer, made up by the dataset, year, pollutant and sector names separated by a slash (in this figure "CAMS 8.1/2022/NOx/F").
+The selected year is displayed with a black border (2022 in the previous figure) and the combinations of pollutants and sectors is updated at each selection on the horizontal years list (use the left and right arrows to move beyond the visible years). After the year, the user can select the pollutant on the rows and the sector on the columns of the bidimensional matrix, by simply clicking on one of the green chips (for instance NOx/F in the previous figure). The dropdown list is then updated with the full "path" of the selected layer, made up by the dataset, year, pollutant and sector names separated by a slash (in this figure "CAMS 8.1/2022/NOx/F").
 
 
 Visual comparison on the map
@@ -38,8 +38,29 @@ Once the selection of the left and right layer is done, the two dataset are disp
 
    Two layers compared by moving the vertical slider
 
-Each time the slider is moved, a blue marker is positioned in the vertical center of the slider and the correspondant emission mass of the two layers is displayed on the top bar. The user can autonomously move the marker by simply clicking on any area of the map to query emission mass at any location.
+Each time the slider is moved, a blue marker is positioned on the vertical center of the slider and the correspondant emission density (in tons per squared kilometer) of the two layers is displayed on the top bar, together with the North and East coordinate of the current marker position. The user can autonomously move the marker by simply clicking on any area of the map to query emission density at any location.
 
 .. figure:: graphics/QualitativeQueryPixel.png
 
-   By clicking on any location, the blue marker is moved and the emission mass of the two layers is displayed on the top bar
+   By clicking on any location, the blue marker is moved and the emission density of the two layers is displayed on the top bar
+   
+   
+Other comparison functions
+--------------------------
+
+On the left side of the top bar a small toolbar is displayed, made up of three buttons:
+
+.. figure:: graphics/QualitativeToolbar.png
+
+   Toolbar icons to switch from layers comparison to single layer display of left or right layer
+   
+By default the third button is activated ("Compare left and right grid"), which sets up the comparison of the two selected layers and the presence, on top of the map, of the movable vertical slider. By clicking on the first and second icon of the toolbar, the single layer visualization is activated, respectively on the left or right layer, allowing for the inspection of only one of the two layers.
+
+At the lower-left side of the map, a panel displaying the legend is present. It contains a graduated legend of the colors used to represent emission density values. The top and bottom value of the legend are automatically calculated from the mean and standard deviation of the density values of the two selected layers.
+
+.. figure:: graphics/QualitativeLegend.png
+
+   Lower-left panel: legend and opacity widgets
+   
+The opacity slider can be used to apply a general transparency to all the pixels of the two displayed layers, so that the background map can be visible. On the bottom of the panel a on/off switch enables the user to make completely transparent all the pixels that have zero emission density.
+
