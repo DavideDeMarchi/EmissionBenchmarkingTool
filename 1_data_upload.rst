@@ -149,7 +149,7 @@ Load a single layer
       
       * **layer**: a single bidimensional matrix containing emissions mass in Tons per year for a specific combination of year/pollutant/sector
       * **dataset**: a set of layers 
-      * **custom dataset**: a set of layers loaded by a user from one or more input raster files (user can create one or more datasets)
+      * **custom dataset**: a set of layers loaded by a user from one or more input raster files (each user can create one or more datasets)
       * **standard dataset**: a dataset preloaded inside the Emission Benchmarking Tool (currently EMEP, EDGAR and CAMS for multiple year and almost all pollutants/sectors combinations available)
       
       The comparison functions, both qualitative and quantitative, compare two layers, where one layer can belong or to a **custom dataset** or to a **standard dataset**. So it is possible to compare two custom layers, or two standard layers or one custom layer with a standard one.
